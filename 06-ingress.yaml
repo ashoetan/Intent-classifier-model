@@ -24,3 +24,8 @@ spec:
 #      -H "Host: example.com" \
 #      -H "Content-Type: application/json" \
 #      -d '{"text":"I want to cancel my subscription"}'
+
+# curl --resolve example.com:80:10.10.20.210:31841 -X POST http://example.com/predict \
+#      -H "Content-Type: application/json" \
+#      -d '{"text":"I want to cancel my subscription"}'
+
