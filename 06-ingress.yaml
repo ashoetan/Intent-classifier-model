@@ -8,7 +8,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-    - host: <your-domain-or-elb-dns>
+    - host: example.com
       http:
         paths:
           - path: /predict
@@ -18,3 +18,9 @@ spec:
                 name: intent-classifier
                 port:
                   number: 80
+
+
+# curl -X POST http://10.10.20.210:31841/predict \
+#      -H "Host: example.com" \
+#      -H "Content-Type: application/json" \
+#      -d '{"text":"I want to cancel my subscription"}'
